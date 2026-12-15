@@ -5,6 +5,7 @@ resources:
   - ../../base
   - namespace.yaml
   - storage.yaml
+  - gateway.yaml
 patches:
   - path: redis-pvc-patch.yaml
   - patch: |-
