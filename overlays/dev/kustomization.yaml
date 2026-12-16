@@ -32,8 +32,8 @@ images:
     newName: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/emailservice
     newTag: v0.10.7
   - name: frontend
-    newName: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/frontend
-    newTag: v0.10.7
+    newName: asia-south1-docker.pkg.dev/boutique-517315/boutique/frontend
+    newTag: 8f4f9d4
   - name: paymentservice
     newName: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice
     newTag: v0.10.7
