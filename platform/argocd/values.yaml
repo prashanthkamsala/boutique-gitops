@@ -1,0 +1,9 @@
+# Lab install: only the pieces we use, to save memory on a 2-node cluster.
+dex:
+  enabled: false
+notifications:
+  enabled: false
+configs:
+  params:
+    # UI is reached only through kubectl port-forward on localhost, so plain HTTP is fine.
+    server.insecure: true
