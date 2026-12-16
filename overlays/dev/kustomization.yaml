@@ -8,6 +8,7 @@ resources:
   - gateway.yaml
 patches:
   - path: redis-pvc-patch.yaml
+  - path: frontend-replicas.yaml
   - patch: |-
       $patch: delete
       apiVersion: v1
